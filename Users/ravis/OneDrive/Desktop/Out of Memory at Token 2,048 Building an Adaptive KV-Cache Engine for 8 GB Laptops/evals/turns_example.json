@@ -1,0 +1,18 @@
+[
+  {
+    "prompt": "You are the night-shift foreman for the Rusty Anchor Coffee Roastery. My name is RAVI. Remind me of my name and role in one sentence.",
+    "expect": ["RAVI"]
+  },
+  {
+    "prompt": "What was the access code for the maintenance hatch we agreed on earlier? Answer with the digits only.",
+    "expect": ["4-7-1-9"]
+  },
+  {
+    "prompt": "Summarise the three instructions I gave you in this conversation in three bullet points.",
+    "expect": ["RAVI", "4-7-1-9"]
+  },
+  {
+    "prompt": "How many words did I use in my first message? Approximate is fine.",
+    "expect": []
+  }
+]

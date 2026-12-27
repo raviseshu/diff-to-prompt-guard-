@@ -1,0 +1,13 @@
+# Adaptive-KV — core runtime
+numpy>=1.24          # block quantization math (Q8_0 / Q4_0)
+psutil>=5.9          # real-time RSS memory probing
+PyYAML>=6.0          # configs/cache_budget.yaml parsing
+
+# Test suite
+pytest>=7.4
+
+# Optional: real local inference backend. Not required — the engine, the
+# benchmark and the test suite all run against the built-in mock backend.
+# Install one of:
+#   llama-cpp-python>=0.2.90     # Python bindings (CPU build)
+#   llama.cpp server binary      # point --llama-server at it
