@@ -1,9 +1,0 @@
-budget:
-  max_ram_mb: 2400          # Hard cap for model + KV cache on an 8 GB machine
-  soft_threshold_pct: 70    # Begin compressing warm blocks to Q4_0
-  hard_threshold_pct: 85    # Demote lowest-priority cold blocks to disk
-
-tiers:
-  pinned_sink_tokens: 128   # Always keep the opening system prompt in Tier 0
-  recent_window_tokens: 512 # Active sliding window kept hot
-  cold_store_dir: "./.kv_pool"
